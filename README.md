@@ -4,7 +4,7 @@ An interactive Power BI dashboard that goes beyond basic visualization — featu
 
 ---
 
-## 🖼️ Dashboard Preview
+## Dashboard Preview
 
 | Cars Overview | Cost & Performance |
 |---|---|
@@ -16,16 +16,16 @@ An interactive Power BI dashboard that goes beyond basic visualization — featu
 
 ---
 
-## ⚡ Key Highlights
+## Key Highlights
 
-- 🧠 **Custom scoring model** — Safety, Comfort, and Technology scores built entirely in DAX
-- 🎯 **Real-time recommendation engine** — filter by budget, fuel type, transmission, and body type
-- 📊 **596 cars** across 4 fully interactive dashboard pages
-- 📈 KPIs: Avg Price 3.11M | Safety Rating 4.67 | Maintenance Cost 15.30K | Resale Value 67.36%
+- **Custom scoring model** — Safety, Comfort, and Technology scores built entirely in DAX
+- **Real-time recommendation engine** — filter by budget, fuel type, transmission, and body type
+- **596 cars** across 4 fully interactive dashboard pages
+- KPIs: Avg Price 3.11M | Safety Rating 4.67 | Maintenance Cost 15.30K | Resale Value 67.36%
 
 ---
 
-## 🧠 Scoring System (DAX)
+## Scoring System (DAX)
 
 Cars are ranked using a **multi-dimensional scoring model**:
 
@@ -52,18 +52,18 @@ Cars[LightingScore] + Cars[Keyless Entry], 17) * 10
 
 ---
 
-## 📊 Dashboard Pages
+## Dashboard Pages
 
 | Page | What It Shows |
 |---|---|
-| 🏠 Cars Overview | Brand distribution, fuel type breakdown, price comparison |
-| 💰 Cost & Performance | Maintenance trends, mileage vs engine analysis, budget segmentation |
-| 🛡️ Safety & Features | Safety/comfort scores by fuel type and budget, feature availability |
-| 🎯 Recommendation Engine | Fully filterable car table with Overall Score for instant comparison |
+| Cars Overview | Brand distribution, fuel type breakdown, price comparison |
+| Cost & Performance | Maintenance trends, mileage vs engine analysis, budget segmentation |
+| Safety & Features | Safety/comfort scores by fuel type and budget, feature availability |
+| Recommendation Engine | Fully filterable car table with Overall Score for instant comparison |
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 1. Install [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (free)
 2. Clone this repo and open `Car_Recommendation_Dashboard.pbix`
@@ -71,6 +71,6 @@ Cars[LightingScore] + Cars[Keyless Entry], 17) * 10
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 `Power BI Desktop` &nbsp;|&nbsp; `DAX` &nbsp;|&nbsp; `Power Query (M)`

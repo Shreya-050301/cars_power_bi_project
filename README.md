@@ -1,4 +1,4 @@
-# 🚗 Car Recommendation Dashboard — Power BI
+# Car Recommendation Dashboard — Power BI
 
 An interactive Power BI dashboard that goes beyond basic visualization — featuring a **custom DAX scoring engine** to help users make data-driven car purchase decisions based on safety, comfort, technology, and cost.
 
